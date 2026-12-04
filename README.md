@@ -1,31 +1,25 @@
 # speedCut
 
-Free Maya toolkit that speeds up boolean and hard-surface modeling.
+**speedCut for Maya v2.24** - free Maya tool by Joe Wu ([im3djoe](https://im3djoe.gumroad.com)).
 
-Author: Joe Wu ([im3djoe.com](https://im3djoe.com)) - first released 2019.
+A modelling toolset that speeds up Boolean operations in Maya.
 
-## What it does
-
-- Fast boolean cutters - add, subtract and manage cutters in a few clicks instead of Maya's multi-step boolean workflow
-- Bevel and pattern tools for hard-surface detailing
-- Keeps the workflow inside Maya, no external software needed
+More info, demo and updates: https://im3djoe.gumroad.com/l/speedCut
 
 ## Install
 
-1. Download `speedCut2.25.py`
+1. Download `speedCut2.24.py`
 2. In Maya, open the Script Editor and a **Python** tab
 3. Paste the contents of the file and run it
 
-Tested in Maya 2023 (Windows).
+## Support
 
-## More free tools
+This tool is free. If it saves you time, you can support my work by getting it on Gumroad and leaving a tip:
+https://im3djoe.gumroad.com/l/speedCut
 
-speedCut is one of several free Maya tools I make and maintain, including
-**rapidPlace** (click-place and stamp library meshes) and **speedBend**
-(bend or extrude a tube in one click).
-
-All tools are available free on Gumroad: https://app.gumroad.com/im3djoe
+All my free Maya tools: https://im3djoe.gumroad.com
+Videos: https://www.youtube.com/@Im3dJoe
 
 ## Bugs and feedback
 
-Please open an issue on this repo or contact me through im3djoe.com.
+Please open an issue on this repo.
